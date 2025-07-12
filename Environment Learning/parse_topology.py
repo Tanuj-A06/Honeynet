@@ -1,7 +1,10 @@
 import json
+import os
 
 def parse_topology(path="topology.json"):
-    with open(path, 'r') as f:
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    full_path = os.path.join(script_dir, path)
+    with open(full_path, 'r') as f:
         topology = json.load(f)
 
     print("\n[+] Parsed Honeypot Topology:\n")
