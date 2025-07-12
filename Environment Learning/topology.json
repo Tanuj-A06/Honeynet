@@ -1,0 +1,28 @@
+{
+  "hosts": [
+    {
+      "name": "cowrie-ssh",
+      "ip": "172.20.0.10",
+      "service": "cowrie",
+      "port": 22
+    },
+    {
+      "name": "vsftpd-ftp",
+      "ip": "172.20.0.11",
+      "service": "vsftpd",
+      "port": 21
+    },
+    {
+      "name": "sar2html-web",
+      "ip": "172.20.0.12",
+      "service": "sar2html",
+      "port": 80
+    },
+    {
+      "name": "dvwa-web",
+      "ip": "172.20.0.13",
+      "service": "dvwa",
+      "port": 8080
+    }
+  ]
+}
