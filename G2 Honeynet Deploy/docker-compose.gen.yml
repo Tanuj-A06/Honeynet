@@ -1,0 +1,33 @@
+version: '3'
+services:
+  cowrie-ssh:
+    image: honeypots/cowrie
+    ports:
+      - "22:22"
+    networks:
+      - honeynet
+
+  vsftpd-ftp:
+    image: honeypots/vsftpd
+    ports:
+      - "21:21"
+    networks:
+      - honeynet
+
+  sar2html-web:
+    image: honeypots/sar2html
+    ports:
+      - "80:80"
+    networks:
+      - honeynet
+
+  dvwa-web:
+    image: honeypots/dvwa
+    ports:
+      - "8080:8080"
+    networks:
+      - honeynet
+
+networks:
+  honeynet:
+    driver: bridge
